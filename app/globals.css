@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colors */
+  --color-bg: #0a0e17;
+  --color-surface: #111827;
+  --color-surface-alt: #1a2235;
+  --color-border: #1e2d44;
+  --color-accent: #00e87b;
+  --color-accent-dim: #00c066;
+  --color-accent-glow: rgba(0, 232, 123, 0.15);
+  --color-warning: #ff6b4a;
+  --color-warning-glow: rgba(255, 107, 74, 0.15);
+  --color-star: #ffd700;
+  --color-star-glow: rgba(255, 215, 0, 0.2);
+  --color-social: #c084fc;
+  --color-social-glow: rgba(192, 132, 252, 0.2);
+  --color-player1: #3b82f6;
+  --color-player1-glow: rgba(59, 130, 246, 0.2);
+  --color-player2: #f97316;
+  --color-player2-glow: rgba(249, 115, 22, 0.2);
+  --color-text: #e8edf5;
+  --color-text-dim: #7a8ba8;
+  --color-text-muted: #4a5a74;
+
+  /* Fonts */
+  --font-display: var(--font-oswald), sans-serif;
+  --font-body: var(--font-source-sans), sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  background: #0a0e17;
+  color: #e8edf5;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+/* Prevent zoom on double-tap and pinch */
+* {
+  touch-action: manipulation;
+}
+
+/* Hide scrollbar but allow scrolling */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Remove default tap highlight on iOS */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
